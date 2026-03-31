@@ -2,5 +2,5 @@ services:
   - type: web
     name: deolhosantaluzia
     runtime: static
-    buildCommand: npm install && npm run build
+    buildCommand: npm run build
     staticPublishPath: dist
