@@ -1,4 +1,4 @@
-# Site de gastos de campanha — Meio Kilo
+# Site de gastos de campanha — Santa Luzia Do Norte
 
 Projeto React + Vite com painel analítico dos gastos extraídos do PDF enviado na conversa.
 
